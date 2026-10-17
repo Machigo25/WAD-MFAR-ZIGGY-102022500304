@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelanggan & Alamat</title>
+    <link rel="stylesheet" href="data_pelanggan.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Manajemen Pelanggan & Alamat</h1>
+
+        <div class="kotak">
+            <h2>Profil Akun Pembeli</h2>
+            <form>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama pelanggan" value="Budi Santoso">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="contoh@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="nohp">No. Handphone</label>
+                        <input type="text" id="nohp" placeholder="08xxxxxxxxxx">
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" placeholder="********">
+                    </div>
+                </div>
+                <button type="button" class="button button-primary">Simpan Profil</button>
+            </form>
+        </div>
+
+
+        <div class="kotak">
+            <h2>Tambah Alamat Pengiriman Baru</h2>
+            <form>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="label_alamat">Label Alamat (Contoh: Rumah, Kantor)</label>
+                        <input type="text" id="label_alamat" placeholder="Rumah">
+                    </div>
+                    <div class="form-group">
+                        <label for="penerima">Nama Penerima</label>
+                        <input type="text" id="penerima" placeholder="Nama penerima paket">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="alamat_lengkap">Alamat Lengkap</label>
+                        <textarea id="alamat_lengkap" rows="3" placeholder="Nama jalan, gedung, no rumah, RT/RW"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="kota">Kota/Kabupaten</label>
+                        <input type="text" id="kota" placeholder="Contoh: Bandung">
+                    </div>
+                    <div class="form-group">
+                        <label for="kodepos">Kode Pos</label>
+                        <input type="text" id="kodepos" placeholder="Contoh: 40257">
+                    </div>
+                </div>
+                <button type="button" class="button button-success">Tambah Alamat</button>
+            </form>
+        </div>
+
+        <div class="kotak">
+            <h2>Direktori Daftar Alamat</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Label</th>
+                        <th>Penerima</th>
+                        <th>Alamat Lengkap</th>
+                        <th>Kota & Kode Pos</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Rumah</strong></td>
+                        <td>Budi Santoso</td>
+                        <td>Jl. Telekomunikasi No. 1, Terusan Buah Batu, Kec. Dayeuhkolot</td>
+                        <td>Bandung, 40257</td>
+                        <td><span class="badge">Utama</span></td>
+                        <td>
+                            <button class="button button-warning">Edit</button>
+                            <button class="button button-danger">Hapus</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>Kantor</strong></td>
+                        <td>Rusdi</td>
+                        <td>Gedung Toko Online lt. 3, Jl. Merdeka No. 10</td>
+                        <td>Bandung, 40111</td>
+                        <td></td>
+                        <td>
+                            <button class="button button-warning">Edit</button>
+                            <button class="button button-danger">Hapus</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
